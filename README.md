@@ -1,6 +1,6 @@
 # FAZ AI Assistant download
 
-This is version 0.4.0 of a private lab tool. The app is encrypted: ask the person who
+This is version 0.5.0 of a private lab tool. The app is encrypted: ask the person who
 sent you here for the download password. This is not a Fortinet product.
 
 ## Install or upgrade
