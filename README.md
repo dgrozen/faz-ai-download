@@ -1,6 +1,6 @@
 # FAZ AI Assistant download
 
-This is version 0.5.0 of a private lab tool. The app is encrypted: ask the person who
+This is version 0.6.0 of a private lab tool. The app is encrypted: ask the person who
 sent you here for the download password. This is not a Fortinet product.
 
 ## Install or upgrade
@@ -21,7 +21,7 @@ To upgrade, run the same two commands again. It keeps your settings, keys and hi
 
 If `curl` is missing: `sudo apt install curl`. Each question, and the rights that the
 FortiAnalyzer key needs, are explained in section 4 of the README that comes with the app:
-`sudo less /srv/faz-ai/faz-ai/README.md`.
+`less /usr/local/lib/faz-ai/README.md`.
 
 ## Uninstall
 
